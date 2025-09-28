@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+/******** header ********/
+#head {
+    color: white;
+    text-align: center;
+    background-color:#081b31;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/************ Game Optiones **********/
+
+#choices {
+    color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5rem;
+    gap:3rem;
+}
+
+.gola {
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+}
+
+.gola:hover{
+    border: solid 4px #081b31;
+    cursor: pointer;
+}
+
+#rock {
+    background-image: url("rock.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#paper {
+    background-image: url("paper.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#scissors {
+    background-image: url("scissors.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/*********** score-board ************/
+
+.score-board{
+    display:flex;
+    justify-content:center;
+    align-items:center; 
+    font-size: 2rem;
+    margin-top:50px;
+    gap: 5rem ;
+}
+
+#user-score , #comp-score {
+    font-size:4rem;
+    padding-left:1rem;
+}
+
+/************** masage-board ***************/
+
+.msg-container{
+    display:flex;
+    justify-content:center;
+    align-items:center; 
+    margin-top:5rem;
+
+}
+#msg{
+    background-color:#081b31;
+    color:white;
+    font-size:2rem;
+    display:inline;
+    border-radius:15px;
+    padding: 1rem;
+}
